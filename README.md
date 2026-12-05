@@ -1,9 +1,5 @@
 # [graphsociety.org](https://graphsociety.org/): Novelty, nanotech, and nonsense
 
-> Strange systems for strange times.
-
----
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/graph-society-profile-dark.svg">
@@ -11,4 +7,9 @@
   </picture>
 </p>
 
-The interesting territory is where they intersect: physically possible, unexplored, and conceptually absurd.
+The interesting territory is where they intersect: physically possible, unexplored, and conceptually absurd. 
+
+---
+
+> Strange systems for strange times.
+
