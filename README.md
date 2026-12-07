@@ -1,3 +1,5 @@
+<img align="right" alt="img" src="https://komarev.com/ghpvc/?username=graphsociety&amp;color=orange&amp;style=flat-square">
+
 # [graphsociety.org](https://graphsociety.org/): Novelty, nanotech, and nonsense
 
 <p align="center">
@@ -7,9 +9,8 @@
   </picture>
 </p>
 
-The interesting territory is where they intersect: physically possible, unexplored, and conceptually absurd. 
+The interesting territory is where they intersect: possible, unexplored, and conceptually absurd. Building strange systems for strange times...
 
 ---
 
-> Strange systems for strange times.
-
+<p align="center"><sub>STRANGE SYSTEMS DEPARTMENT • <i>Do NOT let the network escape.</i></sub></p>
