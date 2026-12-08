@@ -9,8 +9,9 @@
   </picture>
 </p>
 
-The interesting territory is where they intersect: possible, unexplored, and conceptually absurd. Building strange systems for strange times...
+Building strange systems for strange times. The interesting territory is where they intersect: possible, unexplored, and conceptually absurd... 
 
 ---
 
 <p align="center"><sub>STRANGE SYSTEMS DEPARTMENT • <i>Do NOT let the network escape.</i></sub></p>
+
