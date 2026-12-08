@@ -1,3 +1,7 @@
+<p align="center"><sub> <i>Do NOT scale drawing. • STRANGE SYSTEMS DEPARTMENT</i></sub></p>
+
+---
+
 <img align="right" alt="img" src="https://komarev.com/ghpvc/?username=graphsociety&amp;color=orange&amp;style=flat-square">
 
 # [graphsociety.org](https://graphsociety.org/): Novelty, nanotech, and nonsense
