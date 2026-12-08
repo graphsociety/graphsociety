@@ -14,7 +14,9 @@
   </picture>
 </p>
 
-<p align="center">The interesting territory is where they intersect: possible, unexplored, and conceptually absurd.</p>
+<p align="center">The interesting territory is where they intersect:</p> 
+  
+<p align="center">POSSIBLE ∩ UNEXPLORED ∩ CONCEPTUALLY ABSURD</p>
 
 <p align="center">Building strange systems for strange times.</p>
 
