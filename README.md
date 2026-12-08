@@ -1,10 +1,11 @@
-<p align="center"><sub> <i>Do NOT scale drawing. • STRANGE SYSTEMS DEPARTMENT</i></sub></p>
+<p align="center"><sub>• <i>Do NOT scale drawing.</i> •</sub></p>
 
 ---
 
 <img align="right" alt="img" src="https://komarev.com/ghpvc/?username=graphsociety&amp;color=orange&amp;style=flat-square">
 
-# [graphsociety.org](https://graphsociety.org/): Novelty, nanotech, and nonsense
+<h1 align="center"><a href="https://graphsociety.org/">graphsociety.org</a>: Novelty, nanotech, and nonsense
+</h1>
 
 <p align="center">
   <picture>
@@ -13,7 +14,9 @@
   </picture>
 </p>
 
-Building strange systems for strange times. The interesting territory is where they intersect: possible, unexplored, and conceptually absurd... 
+<p align="center">Building strange systems for strange times.</p>
+
+<p align="center">The interesting territory is where they intersect: possible, unexplored, and conceptually absurd.</p>
 
 ---
 
